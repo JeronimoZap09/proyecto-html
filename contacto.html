@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Diomedes Diaz </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Diomedes Diaz</h1>
+
+    <div class="frase-principal">
+        "El Cacique de La Junta, una leyenda del vallenato colombiano."
+    </div>
+
+    <header class="navegacion-principal">
+        <img src="image/logo.png" class="logo">
+        <nav>
+
+            <a href="index.html">Inicio</a>
+            <a href="historia.html">Historia</a>
+            <a href="galeria.html">Galeria</a>
+            <a href="musica.html">Música</a>
+            <a href="impacto.html">Impacto</a>
+            <a href="curiosidades.html">Curiosidades</a>
+            <a href="contacto.html">Contacto</a>
+
+        </nav>
+
+    </header>
+
+    <main class="container">
+
+    <section>
+
+        <div class="subtitulos">
+
+            <p>Contáctanos</p>
+
+        </div>
+
+        <div class="formulario-contacto">
+
+            <p>
+                Si deseas conocer más sobre la trayectoria de Diomedes Díaz y recibir información sobre curiosidades,
+                canciones y contenido relacionado con su legado artístico, completa el siguiente formulario.
+            </p>
+
+            <form id="formulario">
+
+                <label for="nombre">
+
+                    Nombre completo
+
+                </label>
+
+                <input type="text" id="nombre" placeholder="Ingrese su nombre completo">
+
+                <label for="correo">
+
+                    Correo electrónico
+
+                </label>
+
+                <input type="email" id="correo" placeholder="Ingrese su correo electrónico">
+
+                <label for="ciudad">
+
+                    Ciudad
+
+                </label>
+
+                <input type="text" id="ciudad" placeholder="Ingrese su ciudad">
+
+                <label for="genero">
+
+                    Género musical favorito
+
+                </label>
+
+                <select id="genero">
+
+                    <option value="">Seleccione una opción</option>
+                    <option>Vallenato</option>
+                    <option>Popular</option>
+                    <option>Ranchera</option>
+                    <option>Salsa</option>
+                    <option>Otro</option>
+
+                </select>
+
+                <label>
+
+                    ¿Qué contenido deseas recibir?
+
+                </label>
+
+                <div class="checks">
+
+                    <label>
+
+                        <input type="checkbox" value="Noticias">
+
+                        Noticias
+
+                    </label>
+
+                    <label>
+
+                        <input type="checkbox" value="Canciones">
+
+                        Canciones
+
+                    </label>
+
+                    <label>
+
+                        <input type="checkbox" value="Curiosidades">
+
+                        Curiosidades
+
+                    </label>
+
+                </div>
+
+                <label for="comentarios">
+
+                    Comentarios
+
+                </label>
+
+                <textarea id="comentarios" rows="5"
+                    placeholder="Escribe aquí tu comentario..."></textarea>
+
+                <button type="submit">
+
+                    Registrarse
+
+                </button>
+
+            </form>
+
+        </div>
+
+        </section>
+
+    <div class="modal" id="modal">
+
+        <div class="modal-contenido">
+
+            <h2>¡Registro realizado correctamente!</h2>
+
+            <p>
+                Gracias por registrarte.
+            </p>
+
+            <p>
+                Muy pronto recibirás más información sobre Diomedes Díaz.
+            </p>
+
+            <button id="cerrarModal">
+
+                Aceptar
+
+            </button>
+
+        </div>
+
+    </div>
+
+</main>
+
+<footer>
+
+    © Diomedes Diaz
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
